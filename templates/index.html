@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voice Action App</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎙 Voice Action App</h1>
+    <p class="subtitle">
+      Record your thoughts. Turn them into actions.
+    </p>
+
+    <button id="recordBtn">Start Recording</button>
+    <p id="status">Not Recording</p>
+    <textarea id="textInput" placeholder="Transcribed text will appear here..."></textarea>
+
+    <audio id="audioPlayer" controls style="display:none;"></audio>
+
+
+    <div class="card">
+      <h3>📝 Transcribed Text</h3>
+      <p id="transcription">No input yet</p>
+    </div>
+
+    <div class="card">
+      <h3>⚡ Detected Action</h3>
+      <p id="actionType">—</p>
+      <p id="actionDetails">—</p>
+    </div>
+
+    <div class="card">
+  <h3>📋 Saved Actions</h3>
+
+  <div class="columns">
+
+    <div class="column">
+      <h4>📝 Tasks</h4>
+      <div id="taskList"></div>
+    </div>
+
+    <div class="column">
+      <h4>⚡ Events</h4>
+      <div id="eventList"></div>
+    </div>
+
+    <div class="column">
+      <h4>📄 Notes</h4>
+      <div id="summaryList"></div>
+    </div>
+
+  </div>
+</div>
+
+
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
